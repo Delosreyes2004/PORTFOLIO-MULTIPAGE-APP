@@ -3,7 +3,7 @@ A professional, multipage web application built with **Python** and **Streamlit*
 
 ## 🚀 Live Demo
 You can view the live application here: 
-👉 [[Link to your Streamlit Community Cloud URL](https://portfolio-multipage.streamlit.app/)]
+👉 https://portfolio-multipage.streamlit.app/
 
 ---
 
